@@ -1,0 +1,307 @@
+*{
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'comic sans ms';
+    min-height: 2000px;
+}
+.wrapper{
+    width: 1001px;
+    margin: auto;
+    position: relative;
+}
+.logo a{
+    font-size: 20px;
+    font-family: 'poppins',sans-serif;
+    font-weight: 800;
+    color: white;
+    float: left;
+    font-style: italic;
+}
+.logo a span{
+    color: chocolate;
+}
+.menu{
+    float: right;
+}
+nav{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0px;
+    background-color: black;
+    z-index: 1;
+    border-bottom: 1px solid gray;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+nav ul li{
+    float: left;
+}
+nav ul li a{
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+    color: chocolate;
+}
+section{
+    margin: 0px;
+    display: flex;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+a.tbl-one{
+    background: yellow;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px 15px 10px 15px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+a.tbl.one:hover{
+    background: #faa533;
+    text-decoration: none;
+    color: red;
+}
+.hero{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url(img/nasgor1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.hero::after{
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 30%;
+    bottom: 0;
+    background: linear-gradient(0deg, rgba(1,1,3,1) 12%, rgba(255,255,255,0) 50%);
+}
+.hero .content {
+    padding: 1.4rem 7%;
+    max-width: 60rem;
+
+}
+.hero .content h1{
+   font-size: 4em;
+   color: white;
+   text-shadow: 1px 1px 3px rgba(1,1,3,0.5);
+   line-height: 1.2;
+   font-style: initial;
+}
+.hero .content h1 span{
+    color: rgb(152, 52, 6);
+}
+.hero .content .cta{
+    margin-top: 1rem;
+    display: inline-block;
+    padding: 1rem 3rem;
+    font-size: 1.4rem;
+    color: white;
+    background-color: chocolate;
+    border-radius: 0.5rem;
+    box-shadow: 1px 1px 3px rgba(1,1,3,0.5);
+}
+
+
+
+
+.tentang,
+.daftar,
+.nomor {
+    width: 100%;
+    padding: 5rem 7% 1.4rem;
+}
+.kami,
+.kita,
+.semuanya {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-style: italic;
+    line-height: 3;
+}
+.kami span,
+.kita span,
+.semuanya span {
+    color: chocolate;
+}
+.tentang .gambar {
+    display: flex;
+}
+.tentang .gambar .about-img {
+    flex: 1 1 45rem;
+}
+.tentang .gambar .about-img img {
+    width: 100%;
+}
+.tentang .gambar .content {
+    color: white;
+    flex: 1 1 35rem;
+    padding: 0 1rem;
+}
+.tentang .gambar .content h3 {
+    margin-bottom: 1.2rem;
+}
+.tentang .gambar .content p {
+    margin-bottom: 0.8rem;
+    font-weight: 100;
+    line-height: 1.6;
+}
+
+
+
+.kita,
+.semuanya {
+    margin-bottom: 0rem;
+}
+.daftar p,
+.nomor p {
+    text-align: center;
+    max-width: 42rem;
+    color: white;
+    margin: auto;
+    font-weight: 100;
+    line-height: 1.4;
+}
+.makanan,
+.minuman,
+.toping {
+    text-align: center;
+    color: aliceblue;
+    font-size: 25px;
+    font-style: initial;
+    line-height: 3;
+}
+.makanan span {
+    color: chocolate;
+}
+.minuman span {
+    color: chocolate;
+}
+.toping span {
+    color: chocolate;
+}
+.daftar .isi {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+    justify-content: center;
+}
+.menu-card {
+    text-align: center;
+    color: aliceblue;
+    padding-bottom: 4rem;
+}
+.menu-card img {
+    border-radius: 50%;
+    width: 70%;
+    
+}
+.menu-card .menu-card-title {
+    margin: 1rem auto 0.5rem;
+}
+
+
+
+
+
+.nomor .row {
+    display: flex;
+    margin-top: 2rem;
+    background-color: #222;
+}
+.nomor .row .map {
+    flex: 1 1 45rem;
+    width: 100%;
+    object-fit: cover;
+}
+.nomor .row form {
+    flex: 1 1 45rem;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+.nomor .row form .input-group {
+    display: flex;
+    align-items: center;
+    margin-top: 2rem;
+    background-color: var(--bg);
+    border: 1px solid #eee;
+    padding-left: 1rem;
+}
+.nomor .row form .input-group input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    background: none;
+    color: #fff;
+}
+.nomor .row form .bttn {
+    margin-top: 3rem;
+    display: inline-block;
+    padding: 0.5rem 2rem;
+    font-size: 1rem;
+    color: #fff;
+    background-color: chocolate;
+    cursor: pointer;
+}
+
+
+
+
+
+footer {
+    background-color: chocolate;
+    text-align: center;
+    padding: 1rem 0 3rem;
+    margin-top: 3rem;
+}
+footer .social {
+    padding: 1rem 0;
+}
+footer .social a {
+    color: #fff;
+    margin: 0.8rem;
+}
+footer .social a:hover,
+footer .links a:hover {
+    color: var(--bg);
+}
+footer .links {
+    margin-bottom: 1.3rem;
+}
+footer .links a {
+    color: #fff;
+    padding: 0.7rem 1rem;
+}
+footer .credit {
+    font-size: 0.8rem;
+    color: #fff;
+}
+footer .credit span {
+    color: black;
+    font-weight: 1000;
+}
